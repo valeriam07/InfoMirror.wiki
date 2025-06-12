@@ -8,7 +8,7 @@ Transistor (Interruptor LEDs) ➡️ GPIO 27 - PIN 13
 
 Alimentación PIR (+) ➡️ 3V3 POWER - PIN 1
 
-Tierra (-) ➡️ GND - PIN 14
+Tierra (-) ➡️ GND - PIN 6
 
 ## Enlaces 
 Simulación: https://www.tinkercad.com/things/2SsOYMTq1Wj/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits
